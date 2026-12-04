@@ -29,7 +29,7 @@ imugi-lang-packs/
 
 ## การใช้งาน
 
-ตั้งค่าเริ่มต้นไว้ใน Instance ของ Azur Promilia (`JP`, `KR`, `TW`) แล้ว หรือเพิ่ม URL เองได้ที่ **แพ็กภาษา > แหล่งแพ็ก (Language Packs > Source)**:
+ตั้งค่าเริ่มต้นไว้ใน Instance ของ Azur Promilia (`JP`, `TW`) แล้ว หรือเพิ่ม URL เองได้ที่ **แพ็กภาษา > แหล่งแพ็ก (Language Packs > Source)**:
 
 ```text
 https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json

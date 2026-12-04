@@ -29,7 +29,7 @@ imugi-lang-packs/
 
 ## Usage
 
-Pre-configured in the Azur Promilia instance recipes (`JP`, `KR`, `TW`). Manual source URL (**Language Packs > Source**):
+Pre-configured in the Azur Promilia instance recipes (`JP`, `TW`). Manual source URL (**Language Packs > Source**):
 
 ```text
 https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json
