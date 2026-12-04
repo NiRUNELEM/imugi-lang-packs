@@ -41,3 +41,7 @@ https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json
 - **Instances:** [NiRUNELEM/imugi-instances](https://github.com/NiRUNELEM/imugi-instances)
 - **Language Packs:** [NiRUNELEM/imugi-lang-packs](https://github.com/NiRUNELEM/imugi-lang-packs)
 - **Add-ons:** [NiRUNELEM/imugi-addons](https://github.com/NiRUNELEM/imugi-addons)
+
+## License & Disclaimer
+
+Registry and channel metadata are licensed under the [MIT License](LICENSE). Language pack contents are provided for personal use with legally owned copies of the target games (see [LICENSE](LICENSE)); bundled **Noto Sans Thai Looped** fonts are licensed under the **SIL Open Font License 1.1** (see [FONT-LICENSES.txt](FONT-LICENSES.txt)). No game executables, game archives, decryption keys, or DLL hooks are distributed. All game titles and trademarks belong to their respective owners.
