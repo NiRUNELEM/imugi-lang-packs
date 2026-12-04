@@ -1,5 +1,7 @@
 # Imugi Language Packs
 
+**English** | [ภาษาไทย](README.th.md)
+
 Language pack registry and channels for [Imugi Hub](https://github.com/NiRUNELEM/imugi-hub).
 
 ## Published Channels
@@ -17,6 +19,7 @@ Git stores lightweight metadata only (`registry.json` and `<game_key>/`). Packag
 ```text
 imugi-lang-packs/
 ├── README.md
+├── README.th.md
 ├── registry.json
 └── <game_key>/
     └── <server>/

@@ -1,0 +1,43 @@
+# Imugi Language Packs
+
+[English](README.md) | **ภาษาไทย**
+
+คลังทะเบียนและช่องทางดาวน์โหลดแพ็กภาษาสำหรับ [Imugi Hub](https://github.com/NiRUNELEM/imugi-hub)
+
+## ช่องทางแพ็กภาษาที่เผยแพร่
+
+| เกม | เซิร์ฟเวอร์ | Pack ID | เวอร์ชัน | บิลด์เป้าหมาย | Release |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Azur Promilia | JP | `azur-promilia-jp-th-gt-translate` | `2026.12.04` | `3330236` | [v2026.12.04](https://github.com/NiRUNELEM/imugi-lang-packs/releases/tag/azur-promilia-jp-th-gt-translate-v2026.12.04) |
+
+รายการทั้งหมดถูกรวมไว้ใน [`registry.json`](registry.json) สำหรับตรวจอัปเดตตามเวอร์ชันและตรวจสอบ SHA-256
+
+## โครงสร้างไฟล์
+
+ใน Git เก็บเฉพาะไฟล์ metadata ขนาดเล็ก (`registry.json` และ `<game_key>/`) ส่วนไฟล์แพ็ก `.imugi.zip` โฮสต์อยู่บน [GitHub Releases](https://github.com/NiRUNELEM/imugi-lang-packs/releases)
+
+```text
+imugi-lang-packs/
+├── README.md
+├── README.th.md
+├── registry.json
+└── <game_key>/
+    └── <server>/
+        └── <channel>/
+            └── <version>-b<build>.channel.json
+```
+
+## การใช้งาน
+
+ตั้งค่าเริ่มต้นไว้ใน Instance ของ Azur Promilia (`JP`, `KR`, `TW`) แล้ว หรือเพิ่ม URL เองได้ที่ **แพ็กภาษา > แหล่งแพ็ก (Language Packs > Source)**:
+
+```text
+https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json
+```
+
+## Repositories
+
+- **App:** [NiRUNELEM/imugi-hub](https://github.com/NiRUNELEM/imugi-hub) ([Releases](https://github.com/NiRUNELEM/imugi-hub/releases/latest))
+- **Instances:** [NiRUNELEM/imugi-instances](https://github.com/NiRUNELEM/imugi-instances)
+- **Language Packs:** [NiRUNELEM/imugi-lang-packs](https://github.com/NiRUNELEM/imugi-lang-packs)
+- **Add-ons:** [NiRUNELEM/imugi-addons](https://github.com/NiRUNELEM/imugi-addons)
