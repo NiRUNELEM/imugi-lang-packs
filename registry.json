@@ -1,0 +1,25 @@
+{
+  "schema_version": "imugi-registry-v1",
+  "registry_name": "Imugi Language Packs",
+  "instances": [
+    {
+      "id": "azur-promilia-jp-th-gt-translate",
+      "name": "Azur Promilia (JP) - TH · gt-translate",
+      "author": "NiRU",
+      "verified": true,
+      "engine": "Unity IL2CPP",
+      "target_instance_id": "azur-promilia-jp",
+      "game_key": "azur-promilia",
+      "game_exe": "AzurPromiliaJP.exe",
+      "source_lang": "jp",
+      "target_lang": "th",
+      "target_game_version": "3330236",
+      "pack_version": "2026.12.04",
+      "server": "JP",
+      "description": "Thai localization for Build 3330236 (72,532 strings, Google Translate).",
+      "channel_url": "https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/azur-promilia/jp/th-gt-translate/v2026.12.04-b3330236.channel.json",
+      "master_sha256": "4aa3c946e3cc3524b79aa7e789e10fb132a71ec182bae1fadba01025b310bae0",
+      "is_local_source": false
+    }
+  ]
+}
