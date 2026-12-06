@@ -8,7 +8,7 @@
 
 | เกม | เซิร์ฟเวอร์ | Pack ID | เวอร์ชัน | บิลด์เป้าหมาย | Release |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Azur Promilia | JP | `azur-promilia-jp-th-gt-translate` | `2026.12.04` | `3330236` | [v2026.12.04](https://github.com/NiRUNELEM/imugi-lang-packs/releases/tag/azur-promilia-jp-th-gt-translate-v2026.12.04) |
+| Azur Promilia | JP | `azur-promilia-jp-th-gt-translate` | `2026.12.05` | `3330236` | [v2026.12.05](https://github.com/NiRUNELEM/imugi-lang-packs/releases/tag/azur-promilia-jp-th-gt-translate-v2026.12.05) |
 
 รายการทั้งหมดถูกรวมไว้ใน [`registry.json`](registry.json) สำหรับตรวจอัปเดตตามเวอร์ชันและตรวจสอบ SHA-256
 

@@ -8,7 +8,7 @@ Language pack registry and channels for [Imugi Hub](https://github.com/NiRUNELEM
 
 | Game | Server | Pack ID | Version | Target Build | Release |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Azur Promilia | JP | `azur-promilia-jp-th-gt-translate` | `2026.12.04` | `3330236` | [v2026.12.04](https://github.com/NiRUNELEM/imugi-lang-packs/releases/tag/azur-promilia-jp-th-gt-translate-v2026.12.04) |
+| Azur Promilia | JP | `azur-promilia-jp-th-gt-translate` | `2026.12.05` | `3330236` | [v2026.12.05](https://github.com/NiRUNELEM/imugi-lang-packs/releases/tag/azur-promilia-jp-th-gt-translate-v2026.12.05) |
 
 Channels are indexed in [`registry.json`](registry.json) for versioned updates and SHA-256 verification.
 
