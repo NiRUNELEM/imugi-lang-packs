@@ -6,7 +6,7 @@
 
 | ส่วนประกอบ | สถานะ | หมายเหตุ |
 | :--- | :--- | :--- |
-| `registry.json` | รองรับ (`main`) | ดัชนีแพ็กภาษา (`imugi-registry-v1`) สำหรับ Imugi Hub `v1.1.2+` |
+| `registry.json` | รองรับ (`main`) | ดัชนีแพ็กภาษา (`imugi-registry-v1`) สำหรับ Imugi Hub `v1.2.0+` |
 | `<game_key>/<server>/<channel>/*.channel.json` | รองรับ (`main`) | ไฟล์เวอร์ชันพร้อม `bundle_sha256` และ `master_sha256` |
 | `*.imugi.zip` และ `SHA256SUMS.txt` | รองรับ (Releases) | แพ็กภาษาแบบ Pure Unicode และฟอนต์โอเพนซอร์ส |
 

@@ -6,7 +6,7 @@
 
 | Component | Supported | Notes |
 | :--- | :--- | :--- |
-| `registry.json` | Yes (`main`) | Registry index (`imugi-registry-v1`) for Imugi Hub `v1.1.2+` |
+| `registry.json` | Yes (`main`) | Registry index (`imugi-registry-v1`) for Imugi Hub `v1.2.0+` |
 | `<game_key>/<server>/<channel>/*.channel.json` | Yes (`main`) | Versioned feed manifests with `bundle_sha256` and `master_sha256` |
 | `*.imugi.zip` & `SHA256SUMS.txt` | Yes (Releases) | Pure-Unicode language packs and open-licensed fonts |
 
