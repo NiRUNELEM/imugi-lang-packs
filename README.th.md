@@ -20,6 +20,8 @@
 imugi-lang-packs/
 ├── README.md
 ├── README.th.md
+├── SECURITY.md
+├── SECURITY.th.md
 ├── registry.json
 └── <game_key>/
     └── <server>/
@@ -41,6 +43,10 @@ https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json
 - **Instances:** [NiRUNELEM/imugi-instances](https://github.com/NiRUNELEM/imugi-instances)
 - **Language Packs:** [NiRUNELEM/imugi-lang-packs](https://github.com/NiRUNELEM/imugi-lang-packs)
 - **Add-ons:** [NiRUNELEM/imugi-addons](https://github.com/NiRUNELEM/imugi-addons)
+
+## ความปลอดภัย
+
+ดูรายละเอียดเวอร์ชันที่รองรับ การตรวจสอบ SHA-256 และซิปแพ็ก ขอบเขตความไว้วางใจ และช่องทางแจ้งช่องโหว่ได้ที่ [SECURITY.th.md](SECURITY.th.md) ([English Security Policy](SECURITY.md))
 
 ## ใบอนุญาตและข้อสงวนสิทธิ์
 

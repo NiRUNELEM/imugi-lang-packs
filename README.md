@@ -20,6 +20,8 @@ Git stores lightweight metadata only (`registry.json` and `<game_key>/`). Packag
 imugi-lang-packs/
 ├── README.md
 ├── README.th.md
+├── SECURITY.md
+├── SECURITY.th.md
 ├── registry.json
 └── <game_key>/
     └── <server>/
@@ -41,6 +43,10 @@ https://raw.githubusercontent.com/NiRUNELEM/imugi-lang-packs/main/registry.json
 - **Instances:** [NiRUNELEM/imugi-instances](https://github.com/NiRUNELEM/imugi-instances)
 - **Language Packs:** [NiRUNELEM/imugi-lang-packs](https://github.com/NiRUNELEM/imugi-lang-packs)
 - **Add-ons:** [NiRUNELEM/imugi-addons](https://github.com/NiRUNELEM/imugi-addons)
+
+## Security
+
+See [SECURITY.md](SECURITY.md) ([นโยบายความปลอดภัยภาษาไทย](SECURITY.th.md)) for supported versions, SHA-256 and archive guards, trust boundaries, and vulnerability reporting.
 
 ## License & Disclaimer
 
