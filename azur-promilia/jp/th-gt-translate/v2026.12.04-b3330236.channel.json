@@ -1,9 +1,0 @@
-{
-  "id": "azur-promilia-jp-th-gt-translate",
-  "pack_version": "2026.12.04",
-  "target_game_version": "3330236",
-  "bundle_url": "https://github.com/NiRUNELEM/imugi-lang-packs/releases/download/azur-promilia-jp-th-gt-translate-v2026.12.04/azur-promilia-jp-th-gt-translate-v2026.12.04.imugi.zip",
-  "bundle_sha256": "303e10143e4a9b27363c27f6eadd56e6f1123b2c6a6db9cd7e931689dd0b6cb5",
-  "master_sha256": "4aa3c946e3cc3524b79aa7e789e10fb132a71ec182bae1fadba01025b310bae0",
-  "bundle_size_bytes": 15494065
-}
